@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Phone, ExternalLink, Menu, X } from "lucide-react";
+import { Mail, Phone, ExternalLink, Menu, X } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import ProfileImage from "./components/ProfileImage";
 
 export default function App() {
@@ -228,7 +229,7 @@ export default function App() {
                   className="contact-link github-link"
                   rel="noopener noreferrer"
                 >
-                  <Github size={22} />
+                  <FaGithub size={22} />
                   <span>GitHub</span>
                 </a>
 
@@ -238,7 +239,7 @@ export default function App() {
                   className="contact-link linkedin-link"
                   rel="noopener noreferrer"
                 >
-                  <Linkedin size={22} />
+                  <FaLinkedin size={22} />  
                   <span>LinkedIn</span>
                 </a>
               </motion.div>
@@ -328,7 +329,7 @@ export default function App() {
 
               <div className="project-links">
                 <a href={project.github} target="_blank" rel="noopener noreferrer">
-                  <Github size={18} /> GitHub
+                  <FaGithub size={18} /> GitHub
                 </a>
                 <a href={project.live} target="_blank" rel="noopener noreferrer">
                   <ExternalLink size={18} /> Live
@@ -363,14 +364,14 @@ export default function App() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <Github size={20} /> GitHub
+            <FaGithub size={20} /> GitHub
           </a>
           <a
             href="https://www.linkedin.com/in/ashish-chaturvedi-86b9302a4"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <Linkedin size={20} /> LinkedIn
+            <FaLinkedin size={20} />   LinkedIn
           </a>
         </motion.div>
       </section>
